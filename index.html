@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dheepak G – Student Researcher &amp; Innovator</title>
+<meta name="claude:search" content="Interactive space-themed portfolio of Dheepak G, a Grade XI student from Puducherry working on rockets, robotics, AI and computational biology. Visitors explore projects, skills, ISRO and IIT Madras training and awards over an animated starfield, and can launch a rocket. Resembles a mission-control style personal website.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&amp;family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05060f;--panel:rgba(18,20,44,.62);--line:rgba(140,150,255,.18);--tx:#e9ecff;--mut:#9aa3cc;--a:#8b6bff;--b:#25d6ee;--c:#ff7ab6;--d:#ffc66b;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 "Instrument Sans",system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Unbounded,"Trebuchet MS",sans-serif;margin:0;line-height:1.15}
+a{color:inherit;text-decoration:none}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--a),var(--b),var(--c));z-index:60}
+#glow{position:fixed;width:360px;height:360px;border-radius:50%;pointer-events:none;z-index:0;left:0;top:0;background:radial-gradient(circle,rgba(139,107,255,.16),transparent 65%);transform:translate(-50%,-50%);will-change:transform}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;max-width:1180px;margin:12px auto 0;padding:10px 12px 10px 22px;border:1px solid var(--line);border-radius:999px;background:rgba(8,9,24,.72);backdrop-filter:blur(14px);width:calc(100% - 28px)}
+nav b{font:600 15px Unbounded,sans-serif;letter-spacing:.02em}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav a.l{display:block;padding:7px 14px;border-radius:999px;font-size:14px;color:var(--mut);transition:.25s}
+nav a.l:hover,nav a.l.on{background:rgba(139,107,255,.2);color:#fff}
+main{position:relative;z-index:1}
+section{max-width:1180px;margin:0 auto;padding:110px 22px 20px}
+h2{font-size:clamp(26px,4vw,40px);margin-bottom:12px}
+.sub{color:var(--mut);max-width:620px;margin:0 0 40px}
+#home{min-height:100vh;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:30px;padding-top:120px}
+.hi{color:var(--b);font-weight:600;margin:0 0 14px}
+h1{font-size:clamp(40px,7.4vw,92px);font-weight:800;background:linear-gradient(100deg,#fff 20%,#b9a8ff 60%,var(--b));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:18px}
+.role{font:500 clamp(17px,2.2vw,24px)/1.4 Unbounded,sans-serif;min-height:1.5em;color:#d8dcff}
+.role i{display:inline-block;width:3px;height:1.1em;background:var(--b);vertical-align:-3px;margin-left:4px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.lead{color:var(--mut);max-width:540px;margin:20px 0 30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:13px 24px;border-radius:999px;font-weight:600;border:1px solid var(--line);background:var(--panel);cursor:pointer;color:var(--tx);font-family:inherit;font-size:15px;transition:.25s}
+.btn.p{background:linear-gradient(120deg,var(--a),#5b8cff);border:0;box-shadow:0 8px 30px rgba(110,90,255,.4)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 34px rgba(37,214,238,.25)}
+.sys{position:relative;aspect-ratio:1;width:min(100%,460px);margin:0 auto;transition:transform .2s}
+.planet{position:absolute;inset:30%;border-radius:50%;background:radial-gradient(circle at 32% 28%,#ffe3a8,#ff7ab6 38%,#6a3fd6 72%,#1b1450);box-shadow:0 0 70px rgba(255,122,182,.45),inset -18px -12px 40px rgba(0,0,0,.5);animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-10px)}}
+.ring{position:absolute;border-radius:50%;border:1px dashed rgba(160,170,255,.28);animation:sp linear infinite}
+.ring u{position:absolute;top:-7px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--b);box-shadow:0 0 16px var(--b)}
+.r1{inset:14%;animation-duration:14s}.r2{inset:2%;animation-duration:26s;animation-direction:reverse}.r2 u{background:var(--d);box-shadow:0 0 16px var(--d)}
+@keyframes sp{to{transform:rotate(360deg)}}
+.hint{position:absolute;bottom:-4px;left:0;right:0;text-align:center;color:var(--mut);font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-top:40px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;backdrop-filter:blur(8px);position:relative;overflow:hidden}
+.stat{text-align:center}.stat b{display:block;font:800 clamp(30px,4vw,46px) Unbounded,sans-serif;color:var(--b)}.stat span{color:var(--mut);font-size:14px}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:20px}
+.about p{margin:0 0 14px;color:#cdd2f5}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{padding:6px 13px;border-radius:999px;font-size:13.5px;background:rgba(37,214,238,.1);border:1px solid rgba(37,214,238,.3);color:#bff4fb}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.proj{transform-style:preserve-3d;transition:transform .15s,border-color .3s;cursor:default;display:flex;flex-direction:column;gap:10px}
+.proj::after{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),rgba(139,107,255,.22),transparent 60%);opacity:0;transition:.3s;pointer-events:none}
+.proj:hover{border-color:rgba(139,107,255,.6)}.proj:hover::after{opacity:1}
+.ic{font-size:30px}.proj h3{font-size:17px}.proj p{margin:0;color:var(--mut);font-size:15px;flex:1}
+.st{align-self:flex-start;font-size:12.5px;padding:3px 11px;border-radius:999px;background:rgba(255,198,107,.14);color:var(--d)}
+.st.d{background:rgba(120,255,190,.12);color:#7dffbf}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tab{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mut);cursor:pointer;font:500 14px inherit;font-family:inherit;transition:.25s}
+.tab.on{background:linear-gradient(120deg,var(--a),#5b8cff);color:#fff;border-color:transparent}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chip{padding:11px 18px;border-radius:14px;background:var(--panel);border:1px solid var(--line);animation:pop .4s both;transition:.2s}
+.chip:hover{transform:translateY(-4px) scale(1.05);border-color:var(--c);box-shadow:0 8px 24px rgba(255,122,182,.2)}
+@keyframes pop{from{opacity:0;transform:scale(.8)}}
+.tl{position:relative;margin-left:10px;padding-left:30px;border-left:2px solid var(--line)}
+.tl>div{position:relative;margin-bottom:14px;padding:14px 20px}
+.tl>div::before{content:"";position:absolute;left:-39px;top:22px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--b);box-shadow:0 0 12px var(--b)}
+.tl b{display:block}.tl span{color:var(--mut);font-size:14px}
+.ach{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ach .card{display:flex;gap:14px;align-items:flex-start;padding:20px;transition:.25s}
+.ach .card:hover{transform:translateY(-5px);border-color:rgba(255,198,107,.5)}
+.ach em{font-style:normal;font-size:28px}.ach b{display:block;font-size:15.5px;line-height:1.35}.ach span{color:var(--mut);font-size:13.5px}
+.lead3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.lead3 h3{font-size:16px;margin:8px 0}.lead3 p{margin:0;color:var(--mut);font-size:15px}
+.contact{text-align:center;padding:60px 24px}
+.contact h2{font-size:clamp(26px,4.5vw,46px)}
+.contact .btns{justify-content:center;margin-top:26px}
+footer{position:relative;z-index:1;text-align:center;color:var(--mut);padding:50px 20px calc(40px + env(safe-area-inset-bottom,0px));font-size:14px}
+.rocket{position:fixed;left:50%;bottom:-120px;font-size:60px;z-index:80;pointer-events:none;transform:translateX(-50%) rotate(0)}
+.rocket.go{animation:lift 2.6s cubic-bezier(.5,0,.9,.4) forwards}
+@keyframes lift{to{bottom:115vh}}
+.rv{opacity:0;transform:translateY(26px);transition:.8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){#home,.about{grid-template-columns:1fr}.sys{width:min(80%,340px)}.grid,.ach,.lead3{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}nav ul{display:none}}
+@media(max-width:600px){.grid,.ach,.lead3{grid-template-columns:1fr}section{padding-top:90px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+:focus-visible{outline:2px solid var(--b);outline-offset:3px}
+</style>
+</head>
+<body>
+<canvas id="sky"></canvas><div id="prog"></div><div id="glow"></div>
+<nav><b>DHEEPAK G</b><ul id="menu"></ul></nav>
+<main>
+<section id="home">
+  <div>
+    <p class="hi">Hello, I’m</p>
+    <h1>Dheepak G</h1>
+    <div class="role"><span id="type"></span><i></i></div>
+    <p class="lead">Grade XI student from Puducherry building rockets, rovers and AI models. Trained by ISRO and IIT Madras, and aiming for a career in space systems and intelligent machines.</p>
+    <div class="btns"><a class="btn p" href="#projects">Explore my missions</a><a class="btn" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="sys" id="sys">
+    <div class="ring r2"><u></u></div><div class="ring r1"><u></u></div><div class="planet"></div>
+    <div class="hint"></div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="card stat rv"><b data-n="150">0</b><span>pico-satellites launched on one rocket</span></div>
+  <div class="card stat rv"><b data-n="31" data-p="AIR ">0</b><span>Ramanujan National Mathematics Challenge</span></div>
+  <div class="card stat rv"><b data-n="6">0</b><span>hands-on engineering projects</span></div>
+  <div class="card stat rv"><b data-n="15">0</b><span>courses and training programmes</span></div>
+</section>
+
+<section id="about">
+  <h2 class="rv">About me</h2>
+  <p class="sub rv">An interdisciplinary builder who turns ideas into working prototypes.</p>
+  <div class="about">
+    <div class="card rv">
+      <p>I’m a Grade XI student at Aditya Vidyashram Residential School, Puducherry, studying Physics, Chemistry, Mathematics and Computer Science.</p>
+      <p>I combine electronics, programming and scientific research to build things that work: autonomous rovers, hybrid rockets, deep learning models and assistive technology. I’ve been recognised nationally for academic excellence and innovation.</p>
+      <p>My goal is to contribute to advanced research in space systems, robotics and intelligent machines.</p>
+    </div>
+    <div class="card rv"><h3 style="font-size:16px;margin-bottom:16px">What I’m curious about</h3>
+      <div class="tags" id="interests"></div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="rv">Missions &amp; projects</h2>
+  <p class="sub rv">Hover over a card to feel it tilt. Each one started as a question I wanted to answer.</p>
+  <div class="grid" id="pg"></div>
+</section>
+
+<section id="skills">
+  <h2 class="rv">Skills</h2>
+  <p class="sub rv">Pick a category to see the tools I use.</p>
+  <div class="tabs" id="tabs"></div>
+  <div class="chips" id="chips"></div>
+</section>
+
+<section id="training">
+  <h2 class="rv">Training log</h2>
+  <p class="sub rv">Programmes and courses, newest first.</p>
+  <div class="tl" id="tl"></div>
+</section>
+
+<section id="awards">
+  <h2 class="rv">Awards &amp; achievements</h2>
+  <p class="sub rv">Competitions, fairs and recognitions.</p>
+  <div class="ach" id="ach"></div>
+</section>
+
+<section id="lead">
+  <h2 class="rv">Leadership</h2>
+  <p class="sub rv">Guiding others is part of how I learn.</p>
+  <div class="lead3" id="ld"></div>
+</section>
+
+<section id="contact">
+  <div class="card contact rv">
+    <h2>Let’s build something that leaves the atmosphere</h2>
+    <p class="sub" style="margin:14px auto 0">Open to collaborations, research opportunities and conversations about space, AI and robotics.</p>
+    <div class="btns">
+      <a class="btn p" href="mailto:lillibot2054@gmail.com">Email me</a>
+      <a class="btn" href="https://linkedin.com/in/lillibot2054" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/lillibot2054" target="_blank" rel="noopener">GitHub</a>
+      <button class="btn" id="launch">Launch rocket 🚀</button>
+    </div>
+  </div>
+</section>
+</main>
+<footer>© 2026 lillibot. All rights reserved.</footer>
+<div class="rocket" id="rk">🚀</div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const D={
+nav:[["home","Home"],["about","About"],["projects","Projects"],["skills","Skills"],["training","Training"],["awards","Awards"],["contact","Contact"]],
+roles:["Aspiring aerospace engineer","AI and machine learning builder","Robotics and embedded systems maker","Computational biology explorer"],
+interests:["Aerospace engineering","AI and machine learning","Autonomous robotics","Embedded systems and IoT","Computational biology","Physics"],
+proj:[
+["🚀","Pico-Satellite Hybrid Rocket","Part of a multidisciplinary team that designed, integrated and launched a hybrid rocket carrying 150 pico-satellites to study the upper atmosphere. I worked on payload integration and launch operations.","Launched"],
+["🌊","Autonomous Algae-Collecting Rover","An ESP32-powered aquatic rover with navigation logic, I2C and UART sensors and an onboard data logger. Its samples were analysed for biofuel and pharmaceutical uses.","Self research"],
+["🧬","Spirulina Phycocyanin Study","A Python-based computational analysis of phycocyanin to study its antioxidant properties and potential anti-cancer activity, backed by bioinformatics tools and literature review.","Research"],
+["🤟","Smart Sign Language Glove","A wearable glove with flex sensors and an IMU that captures hand gestures. A trained machine learning model turns them into synthesised speech for the hearing-impaired.","In progress"],
+["🧠","Deep Learning for Diagnosis","CNN models in TensorFlow and Keras that detect plant leaf diseases and identify early-stage cancer, improved with EDA, augmentation and preprocessing pipelines.","AI research"],
+["🚁","Disaster Rescue Drone","A multi-rotor autonomous drone for post-disaster search and rescue, using computer vision for survivor detection and obstacle avoidance.","Prototype"]],
+skills:{"Programming":["Python","Embedded C","C++","Java","HTML","CSS"],"AI and ML":["TensorFlow","Keras","OpenCV","MediaPipe","scikit-learn","Image classification","EDA"],"Electronics":["Circuit design","Soldering","Sensors","I2C","UART","SPI"],"Embedded":["Arduino","ESP32","Raspberry Pi","Microcontrollers"],"Robotics":["Structural design","Motor control","Hardware-software integration"],"3D design":["Fusion 360","TinkerCAD","Blender","FDM printing","SLA printing"],"Research":["Google Colab","Microsoft Office","Scientific documentation","Literature review","Bioinformatics tools"]},
+tr:[
+["Space Science and Remote Sensing","ISRO · 2025"],["Satellite Payloads and Mission Operations","ISRO · 2025"],["Orbital Mechanics and Space Applications","ISRO · 2025"],["Rocketry","ISRO · 2025"],["Young Scientist Programme (YUVIKA)","ISRO · 2025"],["Fundamentals of Aerospace Engineering","IIT Madras · 2025"],["Machine Learning","Meritus AI · 2025"],["3D Design and Modelling (Fusion 360)","Autodesk · 2025"],["AI-Assisted Scientific Data Analysis","Independent research · 2025"],["AI and ML Certification","GUVI – HCL · 2024"],["Satellite Design and Integration","Self-directed study · 2024"],["Aerospace Systems and Mission Integration","Space Zone India · 2023"],["Air Science","Vaayusastra · 2023"],["Junior Diploma in STEM","Chitti Labs · 2023"],["Embedded Systems and IoT","Independent study · 2022"]],
+ach:[
+["🛰️","World record: 150 pico-satellites on a hybrid rocket","World Record Union"],["🧑‍🚀","YUVIKA Young Scientist Programme","ISRO"],["💡","INSPIRE Award – MANAK","DST, Government of India"],["➗","Ramanujan National Mathematics Challenge – All India Rank 31","National"],["🤖","World Robotics Olympiad – National Finalist","WRO"],["🧠","National STEM Quiz – Grand Finale Finalist","GUJCOST"],["🎯","Youth Ideathon 2024 – Finalist","IIT Delhi"],["🥇","State Level Science Exhibition – 1st Prize and Best Exhibit","State"],["🚦","Road Safety Month Innovation Award","State"],["🔬","Southern India Science Fair – Innovation Project Showcase","National"],["🏆","School Science Fair – Winner","School"],["📚","Inter-school quizzes and academic competitions","Various"]],
+ld:[["🏠","School House Captain","Coordinated team activities, maintained discipline and represented the house in academic and cultural events."],["🧑‍🏫","ATL Student Mentor","Guided junior students in the fundamentals of electronics, robotics and programming at the Atal Tinkering Lab."],["🎤","Technical Demonstrator","Presented projects at school exhibitions and inter-school technical events, showcasing applied STEM work."]]};
+
+$("#menu").innerHTML=D.nav.map(n=>`<li><a class="l" href="#${n[0]}">${n[1]}</a></li>`).join("");
+$("#interests").innerHTML=D.interests.map(t=>`<span class="tag">${t}</span>`).join("");
+$("#pg").innerHTML=D.proj.map(p=>`<article class="card proj rv"><span class="ic">${p[0]}</span><h3>${p[1]}</h3><p>${p[2]}</p><span class="st ${p[3]=="Launched"?"d":""}">${p[3]}</span></article>`).join("");
+$("#tl").innerHTML=D.tr.map(t=>`<div class="card rv"><b>${t[0]}</b><span>${t[1]}</span></div>`).join("");
+$("#ach").innerHTML=D.ach.map(a=>`<div class="card rv"><em>${a[0]}</em><div><b>${a[1]}</b><span>${a[2]}</span></div></div>`).join("");
+$("#ld").innerHTML=D.ld.map(l=>`<div class="card rv"><span class="ic">${l[0]}</span><h3>${l[1]}</h3><p>${l[2]}</p></div>`).join("");
+
+const keys=Object.keys(D.skills);
+$("#tabs").innerHTML=keys.map((k,i)=>`<button class="tab${i?"":" on"}" data-k="${k}">${k}</button>`).join("");
+function showSk(k){$("#chips").innerHTML=D.skills[k].map((s,i)=>`<span class="chip" style="animation-delay:${i*60}ms">${s}</span>`).join("")}
+showSk(keys[0]);
+$("#tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(!b)return;$$(".tab").forEach(t=>t.classList.toggle("on",t===b));showSk(b.dataset.k)});
+
+/* typing */
+(function(){let r=0,c=0,del=false;const el=$("#type");(function t(){const w=D.roles[r];c+=del?-1:1;el.textContent=w.slice(0,c);let s=del?25:60;if(!del&&c==w.length){del=true;s=1500}else if(del&&c==0){del=false;r=(r+1)%D.roles.length;s=350}setTimeout(t,s)})()})();
+
+/* reveal + counters */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");const n=e.target.querySelector("[data-n]");if(n&&!n.done){n.done=1;const to=+n.dataset.n,p=n.dataset.p||"",t0=performance.now();(function f(t){const k=Math.min((t-t0)/1400,1);n.textContent=p+Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)}io.unobserve(e.target)}}),{threshold:.15});
+$$(".rv").forEach(e=>io.observe(e));
+
+/* scroll progress + active nav */
+const secs=$$("section[id]");
+addEventListener("scroll",()=>{const h=document.documentElement;$("#prog").style.width=(scrollY/(h.scrollHeight-innerHeight)*100)+"%";let cur="home";secs.forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=s.id});$$("nav a.l").forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+cur))},{passive:true});
+
+/* tilt cards */
+document.addEventListener("pointermove",e=>{const c=e.target.closest&&e.target.closest(".proj");if(!c)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.transform=`perspective(700px) rotateX(${(.5-y)*10}deg) rotateY(${(x-.5)*12}deg) translateY(-4px)`;c.style.setProperty("--mx",x*100+"%");c.style.setProperty("--my",y*100+"%")});
+$$(".proj").forEach(c=>c.addEventListener("pointerleave",()=>c.style.transform=""));
+
+/* starfield */
+const cv=$("#sky"),g=cv.getContext("2d");let W,H,stars=[],shoot=[],mx=0,my=0,tx=0,ty=0;
+function size(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);stars=Array.from({length:Math.round(W*H/5200)},()=>({x:Math.random()*W,y:Math.random()*H,z:Math.random()*2.2+.3,t:Math.random()*6,h:Math.random()<.2?200:Math.random()<.5?260:40}))}
+size();addEventListener("resize",size);
+addEventListener("pointermove",e=>{tx=(e.clientX/W-.5);ty=(e.clientY/H-.5);const gl=$("#glow");gl.style.transform=`translate(${e.clientX-180}px,${e.clientY-180}px)`;const s=$("#sys");if(s)s.style.transform=`translate(${tx*-24}px,${ty*-24}px)`});
+setInterval(()=>{if(shoot.length<2&&!document.hidden)shoot.push({x:Math.random()*W,y:Math.random()*H*.5,l:0})},2800);
+function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;g.clearRect(0,0,W,H);
+const n=g.createRadialGradient(W*.8,H*.2,0,W*.8,H*.2,W*.6);n.addColorStop(0,"rgba(90,60,200,.18)");n.addColorStop(1,"transparent");g.fillStyle=n;g.fillRect(0,0,W,H);
+const n2=g.createRadialGradient(W*.1,H*.85,0,W*.1,H*.85,W*.5);n2.addColorStop(0,"rgba(20,160,190,.12)");n2.addColorStop(1,"transparent");g.fillStyle=n2;g.fillRect(0,0,W,H);
+for(const s of stars){const x=((s.x-mx*s.z*40+scrollY*.02*s.z)%W+W)%W,y=((s.y-my*s.z*40-scrollY*.06*s.z)%H+H)%H,a=.45+.55*Math.sin(t/700*s.z+s.t);g.fillStyle=`hsla(${s.h},80%,88%,${a})`;g.beginPath();g.arc(x,y,s.z*.7,0,6.3);g.fill()}
+shoot=shoot.filter(s=>{s.x+=9;s.y+=5;s.l++;const a=1-s.l/60;g.strokeStyle=`rgba(190,220,255,${a})`;g.lineWidth=1.6;g.beginPath();g.moveTo(s.x,s.y);g.lineTo(s.x-90,s.y-50);g.stroke();return s.l<60});
+requestAnimationFrame(draw)}
+requestAnimationFrame(draw);
+
+/* rocket */
+$("#launch").addEventListener("click",()=>{const r=$("#rk");r.classList.remove("go");void r.offsetWidth;r.style.transform="translateX(-50%) rotate(-45deg)";r.classList.add("go")});
+</script>
+</body>
+</html>
