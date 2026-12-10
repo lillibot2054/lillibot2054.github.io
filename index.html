@@ -47,7 +47,8 @@ h1{font-size:clamp(40px,7.4vw,92px);font-weight:800;background:linear-gradient(1
 .hint{position:absolute;bottom:-4px;left:0;right:0;text-align:center;color:var(--mut);font-size:13px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-top:40px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;backdrop-filter:blur(8px);position:relative;overflow:hidden}
-.stat{text-align:center}.stat b{display:block;font:800 clamp(30px,4vw,46px) Unbounded,sans-serif;color:var(--b)}.stat span{color:var(--mut);font-size:14px}
+.stat{text-align:center}.stat b{display:block;font:800 clamp(30px,4vw,46px) Unbounded,sans-serif;color:var(--b)}.stat b[data-s]::after{content:attr(data-s)}
+.stat span{color:var(--mut);font-size:14px}
 .about{display:grid;grid-template-columns:1.3fr 1fr;gap:20px}
 .about p{margin:0 0 14px;color:#cdd2f5}
 .tags{display:flex;flex-wrap:wrap;gap:8px}
@@ -118,8 +119,8 @@ footer{position:relative;z-index:1;text-align:center;color:var(--mut);padding:50
 <section class="stats">
   <div class="card stat rv"><b data-n="150">0</b><span>pico-satellites launched on one rocket</span></div>
   <div class="card stat rv"><b data-n="31" data-p="AIR ">0</b><span>Ramanujan National Mathematics Challenge</span></div>
-  <div class="card stat rv"><b data-n="27" data-s="+ ">0</b><span>hands-on engineering projects</span></div>
-  <div class="card stat rv"><b data-n="25" data-s="+ ">0</b><span>courses and training programmes</span></div>
+  <div class="card stat rv"><b><strong data-n="27">0</strong>+</b><span>hands-on engineering projects</span></div>
+  <div class="card stat rv"><b><strong data-n="25">0</strong>+</b><span>courses and training programmes</span></div>
 </section>
 
 <section id="about">
