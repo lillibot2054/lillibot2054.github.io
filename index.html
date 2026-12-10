@@ -87,6 +87,13 @@ footer{position:relative;z-index:1;text-align:center;color:var(--mut);padding:50
 @media(max-width:900px){#home,.about{grid-template-columns:1fr}.sys{width:min(80%,340px)}.grid,.ach,.lead3{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}nav ul{display:none}}
 @media(max-width:600px){.grid,.ach,.lead3{grid-template-columns:1fr}section{padding-top:90px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+.mp{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.mk.fl{grid-column:1/-1;border-color:rgba(255,198,107,.45)}
+.mkh{display:flex;gap:14px;align-items:center;margin-bottom:16px}.mkh h3{font-size:19px;margin-bottom:8px}
+.mk dl{margin:0 0 16px;display:grid;gap:12px}.mk.fl dl{grid-template-columns:1fr 1fr;gap:14px 34px}
+.mk dt{color:var(--b);font-weight:600;font-size:14px;margin-bottom:2px}.mk dd{margin:0;color:#cdd2f5;font-size:15px}
+.mk .tags{margin-bottom:18px}.mk .btn{padding:9px 18px;font-size:14px}
+@media(max-width:900px){.mp{grid-template-columns:1fr}.mk.fl dl{grid-template-columns:1fr}}
 :focus-visible{outline:2px solid var(--b);outline-offset:3px}
 </style>
 </head>
@@ -111,8 +118,8 @@ footer{position:relative;z-index:1;text-align:center;color:var(--mut);padding:50
 <section class="stats">
   <div class="card stat rv"><b data-n="150">0</b><span>pico-satellites launched on one rocket</span></div>
   <div class="card stat rv"><b data-n="31" data-p="AIR ">0</b><span>Ramanujan National Mathematics Challenge</span></div>
-  <div class="card stat rv"><b data-n="6">0</b><span>hands-on engineering projects</span></div>
-  <div class="card stat rv"><b data-n="15">0</b><span>courses and training programmes</span></div>
+  <div class="card stat rv"><b data-n="27+">0</b><span>hands-on engineering projects</span></div>
+  <div class="card stat rv"><b data-n="25+">0</b><span>courses and training programmes</span></div>
 </section>
 
 <section id="about">
@@ -133,6 +140,12 @@ footer{position:relative;z-index:1;text-align:center;color:var(--mut);padding:50
   <h2 class="rv">Missions &amp; projects</h2>
   <p class="sub rv">Hover over a card to feel it tilt. Each one started as a question I wanted to answer.</p>
   <div class="grid" id="pg"></div>
+</section>
+
+<section id="portfolio">
+  <h2 class="rv">Maker portfolio</h2>
+  <p class="sub rv">Hands-on builds in detail: the problem, what I made, my own role and what came out of it.</p>
+  <div class="mp" id="mp"></div>
 </section>
 
 <section id="skills">
@@ -179,7 +192,7 @@ footer{position:relative;z-index:1;text-align:center;color:var(--mut);padding:50
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const D={
-nav:[["home","Home"],["about","About"],["projects","Projects"],["skills","Skills"],["training","Training"],["awards","Awards"],["contact","Contact"]],
+nav:[["home","Home"],["about","About"],["projects","Projects"],["portfolio","Portfolio"],["skills","Skills"],["training","Training"],["awards","Awards"],["contact","Contact"]],
 roles:["Aspiring aerospace engineer","AI and machine learning builder","Robotics and embedded systems maker","Computational biology explorer"],
 interests:["Aerospace engineering","AI and machine learning","Autonomous robotics","Embedded systems and IoT","Computational biology","Physics"],
 proj:[
@@ -202,6 +215,32 @@ $("#pg").innerHTML=D.proj.map(p=>`<article class="card proj rv"><span class="ic"
 $("#tl").innerHTML=D.tr.map(t=>`<div class="card rv"><b>${t[0]}</b><span>${t[1]}</span></div>`).join("");
 $("#ach").innerHTML=D.ach.map(a=>`<div class="card rv"><em>${a[0]}</em><div><b>${a[1]}</b><span>${a[2]}</span></div></div>`).join("");
 $("#ld").innerHTML=D.ld.map(l=>`<div class="card rv"><span class="ic">${l[0]}</span><h3>${l[1]}</h3><p>${l[2]}</p></div>`).join("");
+
+const GH=["GitHub profile","https://github.com/lillibot2054"];
+const MP=[
+{ic:"🛰️",t:"WEATHER DUDE: weather-monitoring pico-satellite",tag:"Flagship · flown on the 150 pico-satellite rocket",
+ pr:"Weather prediction needs reliable atmospheric data. I built a pico-satellite to collect environmental readings and explore how very small satellites can support weather monitoring and space research.",
+ b:["Pico-satellite","Onboard environmental sensors","Satellite electronics and payload","Rocket integration"],
+ role:"I developed WEATHER DUDE as my own satellite project and took part in the wider hybrid-rocket mission.",
+ res:"WEATHER DUDE was one of the 150 pico-satellites carried by the hybrid rocket, and went through practical payload integration.",
+ ch:null,l:[GH]},
+{ic:"🌱",t:"AI leaf disease detection rover",tag:"Raspberry Pi 4 · computer vision",
+ pr:"Plant diseases can cut crop yields. I wanted an accessible AI system that spots them on an embedded computer.",
+ b:["Raspberry Pi 4","USB webcam","TensorFlow Lite","224×224 input","10 classes","Python","GPIO LED and servo","L298N motor driver"],
+ role:"Independent work: model integration, Python code, camera integration, embedded deployment and the live dashboard.",
+ res:"Trained on about 10,550 images: 3,700 tomato, 3,350 maize and 3,500 unknown. Individual predictions show about 97–99% confidence; a formal accuracy test is next.",
+ ch:"Running the model on a small Raspberry Pi. I used TensorFlow Lite so inference works on limited hardware.",l:[GH]},
+{ic:"🤟",t:"Smart sign language glove",tag:"Assistive technology · in progress",
+ pr:"People who use sign language often face communication barriers. I’m building a glove that turns hand gestures into spoken words.",
+ b:["Flex sensors","IMU","Microcontroller electronics","Machine learning gesture model","Speech output"],
+ role:"Hardware integration, programming, sensor interfacing and the gesture-recognition system.",
+ res:null,ch:null,l:[GH]},
+{ic:"🫁",t:"Lung cancer image classification",tag:"Deep learning · medical imaging",
+ pr:"I wanted to see how deep learning and computer vision can help classify lung images and support automated medical image analysis.",
+ b:["Python","CNN","TensorFlow","Keras","OpenCV",".h5 model"],
+ role:"Model development, dataset processing, training, evaluation and the computer-vision implementation.",
+ res:null,ch:"Turning a trained model into a working pipeline that takes an image and returns a prediction.",l:[GH]}];
+$("#mp").innerHTML=MP.map((p,i)=>{const row=(k,v)=>v?`<div><dt>${k}</dt><dd>${v}</dd></div>`:"";return `<article class="card mk rv${i?"":" fl"}"><div class="mkh"><span class="ic">${p.ic}</span><div><h3>${p.t}</h3><span class="st${i?"":" d"}">${p.tag}</span></div></div><dl>${row("The problem",p.pr)}${row("My role",p.role)}${row("Results",p.res)}${row("Challenge",p.ch)}</dl><div class="tags">${p.b.map(x=>`<span class="tag">${x}</span>`).join("")}</div><div class="btns">${p.l.map(l=>`<a class="btn" href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join("")}</div></article>`}).join("");
 
 const keys=Object.keys(D.skills);
 $("#tabs").innerHTML=keys.map((k,i)=>`<button class="tab${i?"":" on"}" data-k="${k}">${k}</button>`).join("");
